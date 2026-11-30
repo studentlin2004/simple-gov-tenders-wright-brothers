@@ -13,6 +13,7 @@
 **官方平台：** [https://web.pcc.gov.tw/](https://web.pcc.gov.tw/) （政府電子採購網）
 
 ### 倉庫實戰範本快速導覽
+- **可執行工具：** [政府標案自動搜尋與歷史決標分析腳本 (`search-tenders.py`)](./search-tenders.py)
 - [通用版 1 頁公司簡介範本](./company-intro-template.md)
 - [機關分眾客製版 1 頁公司簡介（民航局／文化觀傳局／科博館學校）](./company-intro-by-agency.md)
 - [機關窗口開發信與電話／LINE 聯絡話術範本](./outreach-templates.md)
@@ -22,6 +23,28 @@
 - [CRM 開發與投標進度追蹤表（Excel / Notion 可匯入）](./progress-tracker.md)
 - [入門行動檢查表](./action-checklist.md)
 - [AI 協作指令範本](./prompt-template.md)
+
+### 🚀 快速執行：自動抓取最新標案與歷史決標窗口
+
+本倉庫內附零外部依賴的 Python 3 自動搜尋腳本 `search-tenders.py`（免 `pip install`，Mac / Windows / Linux 有 Python 3 即可直接跑），會自動串接台灣政府採購開放資料 API、過濾無關工程修繕雜訊，並補齊**機關承辦人姓名、電話分機、公務 Email、截止投標時間與官方連結**：
+
+```bash
+# 1. 直接執行：掃描最近 120 天相關「招標中」與「決標」標案
+python3 search-tenders.py
+
+# 2. 互動選單模式（不知道下什麼參數時用這個最方便！）
+python3 search-tenders.py -i
+
+# 3. 航空與模型大挖寶：撈出近 5 年買過飛機模型／飛安宣導品的機關承辦電話與信箱
+python3 search-tenders.py --preset aviation --days 1825
+
+# 4. 自訂關鍵字搜尋（例：只找鑰匙圈、臂章、紀念章）
+python3 search-tenders.py -k "鑰匙圈,臂章,紀念章" --days 365
+```
+
+執行完成後，除了終端機直接顯示摘要，還會自動輸出兩份報表至 `reports/` 資料夾：
+- `reports/tenders-report.csv`：Excel 雙擊直接開啟（UTF-8 BOM 編碼，中文絕不亂碼）
+- `reports/tenders-report.md`：Markdown 完整清單（點擊標題直接開啟政府電子採購網官方標單）
 
 ---
 

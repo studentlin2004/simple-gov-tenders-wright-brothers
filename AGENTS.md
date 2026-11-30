@@ -13,7 +13,8 @@
 
 | 檔案 | 用途 |
 |------|------|
-| `README.md` | 主指南（找標案方法、流程、注意事項） |
+| `README.md` | 主指南（找標案方法、流程、注意事項與腳本使用教學） |
+| `search-tenders.py` | 政府標案自動搜尋與歷史決標窗口挖掘腳本（Python 3 免安裝套件直接執行） |
 | `company-intro-template.md` | 1頁公司簡介通用範本（可直接修改後使用） |
 | `company-intro-by-agency.md` | 機關分眾客製版 1 頁公司簡介（民航局／航空站、文化局／觀傳局、博物館／學校） |
 | `outreach-templates.md` | 機關窗口 Email 開發信、電話陌生開發與 LINE 跟進話術範本 |

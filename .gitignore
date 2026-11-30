@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Generated tender reports
+reports/
+
+# macOS
+.DS_Store
