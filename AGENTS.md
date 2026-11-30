@@ -17,6 +17,10 @@
 | `company-intro-template.md` | 1頁公司簡介通用範本（可直接修改後使用） |
 | `company-intro-by-agency.md` | 機關分眾客製版 1 頁公司簡介（民航局／航空站、文化局／觀傳局、博物館／學校） |
 | `outreach-templates.md` | 機關窗口 Email 開發信、電話陌生開發與 LINE 跟進話術範本 |
+| `quotation-template.md` | 小額採購正式報價單範本與 ≤15 萬配單參考組合 |
+| `proposal-template.md` | 簡易服務建議書／企畫書完整填空範本（4–6 頁實戰版） |
+| `target-agencies-and-keywords.md` | 前 10 大優先聯絡機關具體清單與採購網關鍵字／決標反查策略 |
+| `progress-tracker.md` | 可追蹤 CRM 開發進度表與案件控管表（含 Excel/Notion 匯入用 CSV） |
 | `action-checklist.md` | 入門行動檢查表 |
 | `prompt-template.md` | 給其他 AI 的指令範本 |
 | `AGENTS.md` | 本檔（給 AI 的協作說明） |

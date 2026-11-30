@@ -16,6 +16,10 @@
 - [通用版 1 頁公司簡介範本](./company-intro-template.md)
 - [機關分眾客製版 1 頁公司簡介（民航局／文化觀傳局／科博館學校）](./company-intro-by-agency.md)
 - [機關窗口開發信與電話／LINE 聯絡話術範本](./outreach-templates.md)
+- [小額採購報價單範本與配單組合](./quotation-template.md)
+- [簡易服務建議書／企畫書完整範本](./proposal-template.md)
+- [前 10 大優先聯絡機關清單與採購網關鍵字策略](./target-agencies-and-keywords.md)
+- [CRM 開發與投標進度追蹤表（Excel / Notion 可匯入）](./progress-tracker.md)
 - [入門行動檢查表](./action-checklist.md)
 - [AI 協作指令範本](./prompt-template.md)
 
